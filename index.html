@@ -4,54 +4,143 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Kerala Free Matrimony</title>
+
 <style>
-body{
-font-family:Arial,sans-serif;
+*{
 margin:0;
-background:#f5f5f5;
-text-align:center;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
 }
+
+body{
+background:#f8f9fa;
+color:#333;
+}
+
 header{
 background:#e91e63;
 color:white;
-padding:20px;
+padding:15px 20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
 }
+
+header h1{
+font-size:24px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:15px;
+font-weight:bold;
+}
+
 .hero{
-padding:50px 20px;
+padding:80px 20px;
+text-align:center;
+background:linear-gradient(135deg,#ff5f6d,#ffc371);
+color:white;
 }
+
+.hero h2{
+font-size:36px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:25px;
+}
+
 .btn{
 display:inline-block;
-background:#e91e63;
-color:white;
 padding:12px 25px;
+margin:10px;
+background:white;
+color:#e91e63;
 text-decoration:none;
-border-radius:5px;
-margin-top:20px;
+border-radius:30px;
+font-weight:bold;
 }
+
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+padding:40px 20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
 footer{
-background:#333;
+background:#222;
 color:white;
-padding:15px;
-margin-top:40px;
+text-align:center;
+padding:20px;
+margin-top:30px;
 }
 </style>
+
 </head>
 <body>
 
 <header>
 <h1>Kerala Free Matrimony</h1>
-<p>100% Free Matrimony Platform</p>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Bride</a>
+<a href="#">Groom</a>
+<a href="#">Register</a>
+<a href="#">Contact</a>
+</nav>
+
 </header>
 
-<div class="hero">
+<section class="hero">
+
 <h2>Find Your Perfect Life Partner</h2>
-<p>Register for free and connect with genuine bride and groom profiles across Kerala.</p>
+
+<p>Kerala's 100% Free Matrimony Platform</p>
 
 <a href="#" class="btn">Register Free</a>
+
+<a href="#" class="btn">Search Profiles</a>
+
+</section>
+
+<section class="features">
+
+<div class="card">
+<h3>100% Free</h3>
+<p>No registration fee.</p>
 </div>
 
+<div class="card">
+<h3>Trusted Profiles</h3>
+<p>Genuine Kerala members.</p>
+</div>
+
+<div class="card">
+<h3>Easy Search</h3>
+<p>Find your perfect partner.</p>
+</div>
+
+</section>
+
 <footer>
-© 2026 Kerala Free Matrimony. All Rights Reserved.
+
+<p>© 2026 Kerala Free Matrimony</p>
+
 </footer>
 
 </body>
